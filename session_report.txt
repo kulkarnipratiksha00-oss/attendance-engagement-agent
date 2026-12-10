@@ -1,0 +1,12 @@
+=== SESSION REPORT ===
+Presence (attendance): 9%
+Average attention: 20%
+Average participation: 13%
+Average engagement: 17%
+Best moment: 01:29:22 (35%)
+Weakest moment: 01:29:02 (3%)
+Trend: Stable
+
+Recommendations:
+- Attention was low overall: use shorter segments and visual aids.
+- Participation was low: add polls, questions or group discussion.
